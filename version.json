@@ -1,6 +1,6 @@
 {
   "version": "1.4.0",
-  "asarUrl": "https://raw.githubusercontent.com/xiaobai0714/xiaobai-update/main/app.asar",
+  "asarUrl": "https://cdn.jsdelivr.net/gh/xiaobai0714/xiaobai-update@main/app.asar",
   "notes": "首个热更新版本：新增系统优化、文件转换高保真、检查更新功能。",
   "needFullInstall": false
 }
